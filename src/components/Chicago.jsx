@@ -1,5 +1,6 @@
 import hero from '../assets/hero.jpg'
 import photo1 from '../assets/photo1.jpg'
+import photo3 from '../assets/little-lemon.png'
 
 
 
@@ -20,7 +21,7 @@ const Chicago = () => {
                             buscamos compartir nuestro amor por los detalles y
                             la cocina tradicional. Te esperamos en nuestro Local!
                         </p>
-                    </div>    
+                    </div>
                 </div>
             </section>
 
@@ -29,8 +30,8 @@ const Chicago = () => {
                 <h2>Our story</h2>
                 <div className='container'>
                     <div className='story-text'>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur doloribus tempore obcaecati ad debitis dolores esse corrupti ipsa minus dolorum magnam velit unde laborum commodi neque culpa voluptatibus, quia facilis!</p>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur doloribus tempore obcaecati ad debitis dolores esse corrupti ipsa minus dolorum magnam velit unde laborum commodi neque culpa voluptatibus, quia facilis!</p>
+                        <p>Little Lemon was born from a simple passion: bringing people together through good food.
+                            Inspired by Mediterranean cuisine, we believe that every meal should be an experience worth sharing. Our kitchen combines fresh ingredients, traditional flavors, and a modern touch to create dishes that celebrate the joy of cooking.</p>
                     </div>
 
                     <div className='story-img-wrapper'>
@@ -44,10 +45,12 @@ const Chicago = () => {
                     </div>
 
                     <div className='story-text'>
-                        
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur doloribus tempore obcaecati ad debitis dolores esse corrupti ipsa minus dolorum magnam velit unde laborum commodi neque culpa voluptatibus, quia facilis!</p>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur doloribus tempore obcaecati ad debitis dolores esse corrupti ipsa minus dolorum magnam velit unde laborum commodi neque culpa voluptatibus, quia facilis!</p>
+                        <p>At Little Lemon, food is more than just what we serve. It is about sharing moments, creating memories, and making everyone feel at home. Our team puts dedication and care into every dish, welcoming our guests with genuine hospitality. Whether you are joining us for a casual lunch or a special occasion, we want every visit to feel unforgettable.</p>
                     </div>
+                </div>
+
+                <div className='container  story-img-final'>
+                    <img src={photo3} alt="img final" className='story-img3' />
                 </div>
             </section>
         </>

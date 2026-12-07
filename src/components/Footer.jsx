@@ -10,7 +10,7 @@ const Footer = () => {
                     alt="logo footer little lemon"
                     className='footer-logo' />
 
-                <section>
+                <nav aria-label='Navegacion del pie de pagina'>
                     <h4>Navigation</h4>
                     <ul>
                         <li><a href="/">Home</a></li>
@@ -20,7 +20,7 @@ const Footer = () => {
                         <li><a href="/order-online">Order Online</a></li>
                         <li><a href="/login">Login</a></li>
                     </ul>
-                </section>
+                </nav>
 
                 <section>
                     <h4>Contact</h4>
